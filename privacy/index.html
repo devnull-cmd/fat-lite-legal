@@ -6,27 +6,56 @@
 <title>FAT Lite Privacy Policy</title>
 <style>
   :root { color-scheme: light; }
-  body { margin: 0; background: #fff; color: #1c1c1e; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 48px 24px 72px; }
-  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
-  .updated { color: #6e6e73; margin: 0 0 32px; }
-  h2 { font-size: 21px; margin: 36px 0 8px; }
+  body { margin: 0; background: #f5f4f1; color: #1f3330; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: #c9ebd2; padding: 56px 24px 88px; }
+  header > div, main { max-width: 680px; margin: 0 auto; }
+  h1 { font: 800 40px/1.1 ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0 0 8px; letter-spacing: -0.02em; }
+  header p { margin: 0; }
+  main { padding: 0 24px 72px; }
+  h2 { font-size: 21px; line-height: 1.3; margin: 36px 0 8px; }
   p, li { margin: 0 0 12px; }
   ul { padding-left: 22px; }
-  .card { background: #fdf2ef; border-radius: 16px; padding: 18px 20px; margin: 0 0 28px; }
+  .card { background: #fff; border-radius: 24px; padding: 24px; margin: -56px 0 32px; }
   .card p:last-child { margin-bottom: 0; }
-  a { color: #c2410c; }
+  .fact { display: flex; gap: 14px; margin: 0 0 20px; }
+  .fact h2 { font-size: 17px; margin: 0 0 2px; }
+  .fact p { margin: 0; }
+  .fact svg { flex: none; box-sizing: border-box; width: 44px; height: 44px; padding: 11px; border-radius: 50%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .stays svg { background: #c9ebd2; color: #2f7d62; }
+  .counts svg { background: #c8dcf6; color: #4165af; }
+  .never svg { background: #dcd2f4; color: #5e41af; }
+  a { color: #2f7d62; }
 </style>
 </head>
 <body>
+<header>
+<div>
+<h1>Private by design</h1>
+<p>FAT Lite Privacy Policy<br>Effective with FAT Lite 2.8</p>
+</div>
+</header>
 <main>
-<h1>FAT Lite Privacy Policy</h1>
-<p class="updated">Effective with FAT Lite 2.1</p>
 
 <div class="card">
-<p><strong>In short:</strong> FAT Lite reads your statements on your iPhone or iPad, and your statements, numbers,
-plan and family stay there. Signing in is optional and only says who you are: we keep your name, email address and an
-identifier from Apple or Google. There are no ads, no analytics and no tracking, and we never sell your data.</p>
+<div class="fact stays">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+<div><h2>What stays with you</h2>
+<p>Your statements, amounts, plan and family stay on your iPhone or iPad, which reads them itself.</p></div>
+</div>
+<div class="fact counts">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V4M19 20v-5"/></svg>
+<div><h2>What we count</h2>
+<p>If you share anonymous usage: features you use, days you use the app, whether a file could be read and its type,
+app version, and iPhone or iPad. It is under a random ID, not tied to you or your account. You can turn it off at any time.
+<a href="#usage">Everything we count</a></p></div>
+</div>
+<div class="fact never">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h5M16 16l5 5M21 16l-5 5"/></svg>
+<div><h2>What we never collect</h2>
+<p>Statements, amounts or balances, banks or payees. There are no ads and no tracking, and we never sell your data.</p></div>
+</div>
+<p>Signing in is optional and only says who you are: we keep your name, email address and an identifier from Apple or
+Google.</p>
 </div>
 
 <h2>What stays on your iPhone</h2>
@@ -81,6 +110,35 @@ used them.</li>
 <p>Nothing from your statements, plan or family is sent to your account. To limit misuse, the service counts requests
 from each internet address for a minute; we do not keep those addresses.</p>
 
+<h2 id="usage">Anonymous usage</h2>
+<p>When you first open FAT Lite, you choose whether to share anonymous usage. It helps us see which features people use,
+where new people get stuck, and how often a file cannot be read. The switch starts on. Nothing is counted or sent before
+you tap <strong>Accept and continue</strong>, and FAT Lite works the same with it off.</p>
+<p>If you share usage, FAT Lite sends us one record for each day you use it. It holds:</p>
+<ul>
+<li>a random ID, made on your device for this purpose only;</li>
+<li>the date, the app version, whether it is an iPhone or an iPad, and whether the app came from the App Store or
+TestFlight;</li>
+<li>how many times that day each of these happened: opening the app, a page or a feature; steps of getting started, such as
+accepting the terms, starting with Apple, with Google or without an account, and adding a first statement; turning on the
+lock, hidden amounts or the document model; and reading a file, with its type (such as PDF), whether it could be read, and
+the kind of problem if not.</li>
+</ul>
+<p>It never holds your statements or file names, amounts or balances, names, banks or payees, your account or email
+address, your location, or the exact time of anything.</p>
+<p>Your device sends these records to our own service, hosted by Cloudflare, in a database separate from accounts. No
+analytics company receives them. As with any connection, the service sees your internet address while it answers. It uses the
+address to limit misuse and to tell the country, and we do not keep either.</p>
+<p><strong>How long we keep it:</strong> 13 months, then it is deleted.</p>
+<p><strong>Turning it off:</strong> in Profile, turn off <strong>Share anonymous usage</strong>. FAT Lite then forgets the
+random ID and asks our service to delete everything stored under it, as soon as you are online. <strong>Delete all
+data</strong> does the same. If you delete the app without turning this off first, we cannot tell which records were yours, and
+they are deleted after 13 months.</p>
+<p><strong>Where we do not count:</strong> the European Union and the rest of the European Economic Area, the
+United Kingdom, Switzerland, Canada, Brazil, South Korea, India and China. If your device is set to one of
+those countries, sharing is not offered and nothing is sent. If a record still arrives from an internet address there, our
+service discards it.</p>
+
 <h2>If you used FAT Lite 1</h2>
 <p>Before version 2.0, people with FAT Lite Pro could save a copy of their accounts, transactions, pay stubs and plan
 online. FAT Lite 2 no longer uploads anything. A copy saved then is kept, guarded so that only you can read it, so
@@ -93,7 +151,8 @@ Subscriptions. We never see your card or bank details.</p>
 
 <h2>Who processes your data</h2>
 <ul>
-<li><strong>Cloudflare</strong> hosts accounts: the name, email address and identifiers above
+<li><strong>Cloudflare</strong> hosts accounts (the name, email address and identifiers above) and, kept
+separately, anonymous usage
 (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>).</li>
 <li><strong>Supabase</strong> holds accounts and online copies from FAT Lite 1, on servers in the United States
 (<a href="https://supabase.com/privacy">Supabase privacy policy</a>).</li>
@@ -110,22 +169,30 @@ nothing to look them up.</li>
 model once; none of your data is sent with that download, and the model runs on your iPhone
 (<a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>).</li>
 </ul>
-<p>We share your data with no one else, and we do not sell it or use it for advertising.</p>
+<p>We share your data with no one else, and we do not sell it, share it for advertising or use it to track you across
+other apps and websites.</p>
 
 <h2>Deleting your data</h2>
 <ul>
 <li><strong>Delete account</strong> in the app's Profile deletes your account and any online copy from FAT Lite 1 (see
 the exception above), and asks whether to delete the data on that device too. It cannot be undone.</li>
 <li>Without an account, <strong>Delete all data</strong> in Profile erases everything on your iPhone. Deleting the app
-does the same.</li>
+does the same for what is on your iPhone.</li>
+<li>Turning off <strong>Share anonymous usage</strong> deletes the usage records, as described above.</li>
 <li>You can also ask us to delete your account or send you a copy of your data at the address below.</li>
 </ul>
+
+<h2>Your choices and rights</h2>
+<p>You can ask what we hold about you, get a copy, correct it or have it deleted, wherever you live, and we will not treat
+you differently for asking. Write to the address below from the email address of your account, so we know it is you. We cannot
+look up usage records for you, because nothing connects them to you; the switch in Profile deletes them.</p>
 
 <h2>Children</h2>
 <p>FAT Lite is not meant for children under 13, and we do not knowingly collect their data.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, we will update this page and its effective date.</p>
+<p>If this policy changes, we will update this page and its effective date. Before we collect a new kind of data, or use
+data in a new way, FAT Lite will ask you.</p>
 
 <h2>Contact</h2>
 <p>Questions or requests: <a href="mailto:fat2lite@gmail.com">fat2lite@gmail.com</a></p>
